@@ -504,3 +504,128 @@ footer {
         line-height: 1.5;
     }
 }
+
+
+/* PORTADA PROVISIONAL DE MEGA POKEMON WORLD */
+.portada-provisional {
+    min-height: 100vh;
+    background: #f2f5fa;
+}
+.cabecera-provisional {
+    padding: 55px 20px 45px;
+    text-align: center;
+    color: white;
+    background: linear-gradient(135deg, #e63946, #9f1830);
+    border-bottom: 7px solid #ffcc00;
+}
+.cabecera-provisional h1 {
+    margin: 15px 0;
+    font-size: clamp(30px, 5vw, 48px);
+    color: white;
+}
+.cabecera-provisional > p {
+    max-width: 760px;
+    margin: 12px auto;
+    line-height: 1.6;
+}
+.etiqueta-proyecto {
+    display: inline-block;
+    padding: 9px 15px;
+    border: 1px solid #ffdf66;
+    border-radius: 30px;
+    background: #fff3bd;
+    color: #202b45;
+    font-weight: bold;
+    font-size: 13px;
+}
+.cabecera-provisional .texto-destacado {
+    font-weight: bold;
+    font-size: 18px;
+}
+.menu-provisional {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 15px;
+    background: #2455a4;
+}
+.menu-provisional a {
+    padding: 10px 15px;
+    border-radius: 10px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+.menu-provisional a:hover {
+    background: #e63946;
+}
+.contenido-provisional {
+    width: min(100% - 30px, 900px);
+    margin: 35px auto;
+}
+.bloque-provisional {
+    margin: 25px 0;
+    padding: 25px;
+    border-radius: 18px;
+    background: white;
+    box-shadow: 0 5px 18px #00000012;
+}
+.bloque-provisional h2 {
+    margin-top: 0;
+    color: #2455a4;
+}
+.bloque-provisional p {
+    line-height: 1.7;
+}
+.estado-en-proceso,
+.estado-solicitudes {
+    display: inline-block;
+    padding: 10px 14px;
+    border-radius: 10px;
+    background: #fff3bd;
+    color: #202b45;
+    font-weight: bold;
+}
+.noticia-portada {
+    margin: 15px 0;
+    padding: 17px;
+    border-left: 5px solid #e63946;
+    border-radius: 10px;
+    background: #f2f5fa;
+}
+.noticia-portada h3 {
+    margin-top: 0;
+    color: #2455a4;
+}
+.noticia-portada small {
+    color: #68758a;
+}
+.solicitudes-portada {
+    border: 2px solid #ffcc00;
+}
+.pie-provisional {
+    padding: 25px 15px;
+    border-radius: 16px;
+    background: #202b45;
+    color: white;
+    text-align: center;
+}
+.pie-provisional p {
+    margin: 8px;
+}
+@media (max-width: 550px) {
+    .cabecera-provisional {
+        padding: 40px 15px 30px;
+    }
+    .menu-provisional {
+        gap: 5px;
+    }
+    .menu-provisional a {
+        padding: 9px 10px;
+        font-size: 14px;
+    }
+    .bloque-provisional {
+        padding: 20px 16px;
+    }
+}
