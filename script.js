@@ -12,7 +12,7 @@ const juegosInfo = {
 
     "rojo-fuego": {
         nombre: "Pokémon Rojo Fuego",
-        imagen: "imagenes/rojo-fuego.png",
+        imagen: "rojo-fuego.png",
         region: "Kanto",
         consola: "Game Boy Advance",
         anio: "2004",
@@ -38,7 +38,7 @@ const juegosInfo = {
 
     "esmeralda": {
         nombre: "Pokémon Esmeralda",
-        imagen: "imagenes/esmeralda.png",
+        imagen: "esmeralda.png",
         region: "Hoenn",
         consola: "Game Boy Advance",
         anio: "2005",
@@ -58,7 +58,7 @@ const juegosInfo = {
 
     "platino": {
         nombre: "Pokémon Platino",
-        imagen: "imagenes/platino.png",
+        imagen: "platino.png",
         region: "Sinnoh",
         consola: "Nintendo DS",
         anio: "2009",
@@ -78,7 +78,7 @@ const juegosInfo = {
 
     "negro": {
         nombre: "Pokémon Negro",
-        imagen: "imagenes/negro.png",
+        imagen: "negro.png",
         region: "Teselia",
         consola: "Nintendo DS",
         anio: "2011",
@@ -98,7 +98,7 @@ const juegosInfo = {
 
     "blanco": {
         nombre: "Pokémon Blanco",
-        imagen: "imagenes/blanco.png",
+        imagen: "blanco.png",
         region: "Teselia",
         consola: "Nintendo DS",
         anio: "2011",
