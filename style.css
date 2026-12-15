@@ -648,3 +648,25 @@ footer {
     background: #b51e35;
     transform: translateY(-2px);
 }
+
+
+/* SECCION PARA COMPARTIR EL PROYECTO */
+.compartir-portada {
+    text-align: center;
+    border: 2px solid #2455a4;
+}
+.direccion-web {
+    display: inline-block;
+    max-width: 100%;
+    padding: 12px 16px;
+    border: 2px dashed #2455a4;
+    border-radius: 10px;
+    background: #edf2fa;
+    color: #202b45;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+.nota-compartir {
+    color: #68758a;
+    font-size: 14px;
+}
