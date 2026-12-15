@@ -377,3 +377,109 @@ footer {
     color: #ffcc00;
     font-size: 28px;
 }
+
+
+/* MEGA POKEMON WORLD: EQUIPO Y COMUNIDAD */
+.equipo,
+.comunidad {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 28px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 5px 18px #00000012;
+    text-align: center;
+}
+
+.equipo > p,
+.comunidad > p {
+    line-height: 1.7;
+    max-width: 760px;
+    margin: 12px auto 22px;
+}
+
+.tarjetas-equipo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    margin: 24px 0;
+}
+
+.miembro-equipo {
+    padding: 22px;
+    border: 2px solid #dce5f2;
+    border-radius: 16px;
+    background: #f7f9fd;
+}
+
+.miembro-equipo.fundador {
+    border-color: #ffcc00;
+}
+
+.icono-equipo {
+    font-size: 38px;
+}
+
+.miembro-equipo h3,
+.solicitud-equipo h3,
+.comunidad-mensaje h3 {
+    color: #2455a4;
+}
+
+.miembro-equipo span {
+    display: inline-block;
+    padding: 7px 12px;
+    border-radius: 20px;
+    background: #fff3bd;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.solicitud-equipo,
+.comunidad-mensaje {
+    max-width: 760px;
+    margin: 22px auto 0;
+    padding: 22px;
+    border-radius: 16px;
+    background: #f2f5fa;
+    border-left: 5px solid #e63946;
+}
+
+.aviso-equipo {
+    display: inline-block;
+    padding: 8px 12px;
+    border-radius: 9px;
+    background: #fff3bd;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.comunidad-mensaje > span {
+    font-size: 34px;
+}
+
+.comunidad-mensaje small {
+    color: #68758a;
+    font-weight: bold;
+}
+
+.menu-principal a {
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .equipo,
+    .comunidad {
+        margin: 25px 12px;
+        padding: 20px 15px;
+    }
+
+    .menu-principal {
+        gap: 5px;
+    }
+
+    .menu-principal a {
+        padding: 9px 10px;
+        font-size: 14px;
+    }
+}
