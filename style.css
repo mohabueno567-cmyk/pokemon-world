@@ -483,3 +483,24 @@ footer {
         font-size: 14px;
     }
 }
+
+
+/* ESTADO DEL PROYECTO */
+.estado-proyecto {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 10px 16px;
+    border: 1px solid #ffcc00;
+    border-radius: 30px;
+    background: #fff3bd;
+    color: #202b45;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+@media (max-width: 500px) {
+    .estado-proyecto {
+        font-size: 12px;
+        line-height: 1.5;
+    }
+}
