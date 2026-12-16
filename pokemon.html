@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#c92535">
+  <meta name="description" content="Ficha completa de Pokémon en la MEGA POKÉDEX de MEGA POKEMON WORLD.">
+  <title>Ficha Pokémon | MEGA POKÉDEX</title>
+  <link rel="stylesheet" href="pokemon.css">
+  <script src="pokemon.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar"><a href="pokedex.html">← VOLVER A LA MEGA POKÉDEX</a><span>MEGA POKEMON WORLD</span></header>
+    <main id="pokemon-page">
+      <section class="loading-card" id="loading"><div class="loader"></div><h1>Preparando ficha Pokémon...</h1><p>Estamos reuniendo sus datos para la enciclopedia.</p></section>
+      <section class="error-card" id="error" hidden><h1>No encontramos ese Pokémon</h1><p>Vuelve al catálogo y selecciona otro Pokémon.</p><a class="main-button" href="pokedex.html">Volver a la Pokédex</a></section>
+      <div id="pokemon-content" hidden>
+        <section class="pokemon-hero">
+          <div class="hero-copy"><p class="eyebrow">ENCICLOPEDIA POKÉMON · FICHA INDIVIDUAL</p><p class="number" id="number"></p><h1 id="name"></h1><div id="types" class="type-list"></div><p id="flavor" class="flavor"></p></div>
+          <div class="art-wrap"><img id="artwork" alt=""></div>
+        </section>
+        <nav class="quick-nav"><a href="#datos">Datos básicos</a><a href="#estadisticas">Estadísticas</a><a href="#evoluciones">Evoluciones</a><a href="#movimientos">Movimientos</a></nav>
+        <section class="info-section" id="datos"><div class="section-title"><p class="eyebrow">IDENTIDAD</p><h2>Datos básicos</h2></div><div class="facts-grid" id="facts"></div><div class="subsection"><h3>Habilidades</h3><div id="abilities" class="ability-list"></div></div></section>
+        <section class="info-section" id="estadisticas"><div class="section-title"><p class="eyebrow">POTENCIAL</p><h2>Estadísticas base</h2></div><div id="stats" class="stats-list"></div></section>
+        <section class="info-section" id="evoluciones"><div class="section-title"><p class="eyebrow">LÍNEA EVOLUTIVA</p><h2>Evoluciones</h2></div><div id="evolution-chain" class="evolution-list"><p>Consultando cadena evolutiva...</p></div></section>
+        <section class="info-section" id="movimientos"><div class="section-title"><p class="eyebrow">APRENDIZAJE</p><h2>Movimientos</h2><p class="section-note">Algunos movimientos que puede aprender. La lista completa depende del juego.</p></div><div id="moves" class="moves-list"></div></section>
+      </div>
+    </main>
+    <footer><strong>MEGA POKEMON WORLD</strong><span>Proyecto de fans independiente y no oficial. Pokémon pertenece a sus respectivos propietarios.</span></footer>
+  </div>
+</body>
+</html>
