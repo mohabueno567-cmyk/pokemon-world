@@ -1,0 +1,25 @@
+.home-page{min-height:100vh;background:#f1f2f5;color:#252b39;font-family:Arial,sans-serif}
+.home-hero{padding:clamp(42px,8vw,82px) 18px 55px;text-align:center;color:#fff;background:radial-gradient(circle at 85% 20%,#f36a68 0,transparent 28%),linear-gradient(125deg,#d52c3d,#941a29);border-bottom:8px solid #ffd34e}
+.home-kicker,.home-eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.13em}
+.home-kicker{display:inline-block;padding:9px 14px;border:1px solid #ffdf83;border-radius:30px;background:#ffffff18}
+.home-hero h1{margin:18px 0;font-size:clamp(2rem,6vw,3.8rem);line-height:1.12}
+.home-subtitle{font-size:clamp(1.05rem,2.5vw,1.4rem);font-weight:700}
+.home-intro{max-width:680px;margin:18px auto;line-height:1.7;color:#fff4f4}
+.home-status{display:inline-block;margin-top:12px;padding:10px 15px;border-radius:30px;background:#fff2c7;color:#5e4900;font-size:.8rem;font-weight:800}
+.home-content{width:min(1100px,calc(100% - 32px));margin:0 auto 45px}
+.home-welcome{text-align:center;padding:38px 12px 22px}
+.home-eyebrow{margin:0 0 8px;color:#b51e35}
+.home-welcome h2,.home-project h2{margin:0 0 12px;color:#a91e2c;font-size:clamp(1.5rem,3vw,2rem)}
+.home-welcome p:last-child{max-width:650px;margin:0 auto;line-height:1.7;color:#5e6675}
+.home-sections{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.home-card{display:flex;flex-direction:column;align-items:flex-start;min-height:235px;padding:25px;border:2px solid #e5e8ef;border-radius:19px;background:#fff;color:#252b39;text-decoration:none;box-shadow:0 7px 22px #202b450c;transition:transform .18s,box-shadow .18s,border-color .18s}
+.home-card:hover,.home-card:focus-visible{transform:translateY(-4px);border-color:#ffd34e;box-shadow:0 12px 26px #202b4518;outline:none}
+.home-card-icon{font-size:2.5rem;margin-bottom:12px}
+.home-card-label{font-size:.7rem;font-weight:800;letter-spacing:.12em;color:#a91e2c}
+.home-card h3{margin:8px 0;color:#252b39;font-size:1.35rem}
+.home-card p{margin:0 0 20px;line-height:1.6;color:#626b7a}
+.home-card-link{margin-top:auto;color:#a91e2c;font-weight:800}
+.home-project{display:flex;align-items:center;justify-content:space-between;gap:25px;margin-top:28px;padding:28px;border-radius:19px;background:#fff;border-left:6px solid #ffd34e;box-shadow:0 7px 22px #202b450c}
+.home-project p:last-child{max-width:760px;margin-bottom:0;line-height:1.7;color:#626b7a}
+.home-project-mark{flex:0 0 auto;font-size:4rem}
+@media(max-width:620px){.home-sections{grid-template-columns:1fr}.home-card{min-height:200px}.home-project{align-items:flex-start}.home-project-mark{font-size:2.5rem}}
