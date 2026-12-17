@@ -4,35 +4,69 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="google-site-verification" content="tVl2KnfRLfTMkhgdCNMMhSZEiOfI1rL7MmZHThhhCwc">
-  <title>MEGA POKEMON WORLD | En proceso</title>
-  <meta name="description" content="MEGA POKEMON WORLD está en desarrollo. Muy pronto habrá novedades.">
-  <meta name="theme-color" content="#d52c3d">
-  <style>
-    *{box-sizing:border-box}
-    body{min-height:100vh;margin:0;display:grid;place-items:center;padding:24px;background:#f1f2f5;color:#252b39;font-family:Arial,sans-serif;text-align:center}
-    main{width:min(900px,100%);overflow:hidden;border-radius:22px;background:#fff;box-shadow:0 12px 38px #202b4520}
-    header{padding:clamp(42px,8vw,82px) 18px 55px;color:#fff;background:radial-gradient(circle at 85% 20%,#f36a68 0,transparent 28%),linear-gradient(125deg,#d52c3d,#941a29);border-bottom:8px solid #ffd34e}
-    .kicker{display:inline-block;padding:9px 14px;border:1px solid #ffdf83;border-radius:30px;background:#ffffff18;font-size:.78rem;font-weight:800;letter-spacing:.13em}
-    h1{margin:18px 0;font-size:clamp(2rem,6vw,3.8rem);line-height:1.12}
-    .subtitle{font-size:clamp(1.05rem,2.5vw,1.4rem);font-weight:700}
-    .status{display:inline-block;margin-top:12px;padding:10px 15px;border-radius:30px;background:#fff2c7;color:#5e4900;font-size:.8rem;font-weight:800;letter-spacing:.06em}
-    .message{padding:28px 20px 34px;color:#626b7a;line-height:1.7}
-    footer{padding:0 18px 25px;font-size:.8rem;color:#858b97}
-    @media(max-width:480px){body{padding:14px}main{border-radius:16px}}
-  </style>
+  <title>MEGA POKEMON WORLD | Tu mundo Pokémon</title>
+  <meta name="description" content="Explora MEGA POKEMON WORLD: juegos Pokémon, Mega Pokédex, comunidad y noticias en un proyecto independiente hecho por fans.">
+  <meta name="theme-color" content="#c92535">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MEGA POKEMON WORLD">
+  <meta property="og:description" content="Tu aventura. Tu equipo. Tu mundo Pokémon.">
+  <meta property="og:url" content="https://mohabueno567-cmyk.github.io/pokemon-world/">
+  <link rel="stylesheet" href="secciones.css">
+  <link rel="stylesheet" href="home.css">
 </head>
-<body>
-  <main>
-    <header>
-      <div class="kicker">🌟 UN UNIVERSO HECHO POR FANS</div>
-      <h1>⚡ MEGA POKEMON WORLD ⚡</h1>
-      <div class="subtitle">Tu aventura. Tu equipo. Tu mundo Pokémon.</div>
-      <div class="status">🚧 PROYECTO EN PROCESO</div>
-    </header>
-    <section class="message">
-      <p>Estamos preparando algo especial. ¡Vuelve pronto para descubrirlo!</p>
+<body class="home-page">
+  <header class="home-hero">
+    <p class="home-kicker">🌟 UN UNIVERSO HECHO POR FANS</p>
+    <h1>⚡ MEGA POKEMON WORLD ⚡</h1>
+    <p class="home-subtitle">Tu aventura. Tu equipo. Tu mundo Pokémon.</p>
+    <p class="home-intro">¡Bienvenido, entrenador! Explora nuestras secciones y descubre todo lo que estamos construyendo.</p>
+    <span class="home-status">🚧 PROYECTO EN DESARROLLO</span>
+  </header>
+
+  <nav class="mega-menu" aria-label="Navegación principal">
+    <a href="index.html" aria-current="page">🏠 Home</a>
+    <a href="juegos.html">🎮 Juegos</a>
+    <a href="pokedex.html">📘 Mega Pokédex</a>
+    <a href="comunidad.html">🌍 Comunidad</a>
+    <a href="noticias.html">📰 Noticias</a>
+  </nav>
+
+  <main class="home-content">
+    <section class="home-welcome">
+      <p class="home-eyebrow">ELIGE TU CAMINO</p>
+      <h2>¿Qué quieres explorar hoy?</h2>
+      <p>Cada sección tiene su propia página. Entra y descubre lo que ofrece MEGA POKEMON WORLD.</p>
     </section>
-    <footer>Proyecto de fans independiente y no oficial. Pokémon pertenece a sus respectivos propietarios.</footer>
+
+    <section class="home-sections" aria-label="Secciones principales">
+      <a class="home-card card-games" href="juegos.html">
+        <span class="home-card-icon">🎮</span><span class="home-card-label">EXPLORA</span>
+        <h3>Juegos Pokémon</h3><p>Descubre nuestra colección de aventuras y regiones.</p><span class="home-card-link">Entrar en Juegos →</span>
+      </a>
+      <a class="home-card card-pokedex" href="pokedex.html">
+        <span class="home-card-icon">📘</span><span class="home-card-label">DESCUBRE</span>
+        <h3>Mega Pokédex</h3><p>Busca Pokémon y consulta sus fichas individuales.</p><span class="home-card-link">Abrir la Pokédex →</span>
+      </a>
+      <a class="home-card card-community" href="comunidad.html">
+        <span class="home-card-icon">🌍</span><span class="home-card-label">PARTICIPA</span>
+        <h3>Comunidad</h3><p>Comparte ideas y descubre cómo colaborar en el proyecto.</p><span class="home-card-link">Visitar Comunidad →</span>
+      </a>
+      <a class="home-card card-news" href="noticias.html">
+        <span class="home-card-icon">📰</span><span class="home-card-label">MANTENTE AL DÍA</span>
+        <h3>Noticias</h3><p>Consulta los avances y novedades de MEGA POKEMON WORLD.</p><span class="home-card-link">Leer Noticias →</span>
+      </a>
+    </section>
+
+    <section class="home-project">
+      <div><p class="home-eyebrow">NUESTRO OBJETIVO</p><h2>Un proyecto que crece paso a paso</h2>
+      <p>Estamos construyendo un portal para explorar juegos, aprender sobre Pokémon y colaborar en una comunidad moderada. Iremos añadiendo contenido y mejoras poco a poco.</p></div>
+      <div class="home-project-mark" aria-hidden="true">⚡</div>
+    </section>
   </main>
+
+  <footer class="seccion-footer">
+    <strong>MEGA POKEMON WORLD</strong><br>
+    Proyecto de fans independiente y no oficial. Pokémon pertenece a sus respectivos propietarios.
+  </footer>
 </body>
 </html>
